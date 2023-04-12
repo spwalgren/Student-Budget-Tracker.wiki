@@ -1,0 +1,1 @@
+This page will explain the various features to view one's progress, including the calendar.
