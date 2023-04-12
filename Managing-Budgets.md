@@ -1,0 +1,1 @@
+This page will explain what budgets are and how they work with transactions.
