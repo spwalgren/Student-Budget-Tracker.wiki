@@ -36,3 +36,5 @@ A *transaction* is a record of an expense that counts toward a particular budget
 
 *Main page*: [ Viewing Progress](https://github.com/spwalgren/Student-Budget-Tracker/wiki/Viewing-Progress)
 
+Once you have entered in budgets and transactions, the app will start putting your data together to show your progress. Progress is the general term we use to refer to the application of certain transactions to certain budgets. When a particular transaction applies to a particular budget, we say that you are making progress toward that budget. Keeping track of progress is an essential step to making sure that your finances are in order.
+
